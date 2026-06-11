@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Hola Prospect brand tokens — usable as bg-ink, text-latte, font-display, etc. */
+@theme {
+  --color-ink: #141414;        /* near-black, like the chalk wall */
+  --color-paper: #faf8f5;      /* warm off-white */
+  --color-latte: #c49a6c;      /* crema / caramel accent */
+  --color-latte-deep: #8a6844;
+  --color-leaf: #5d7a5e;       /* pothos green, used sparingly */
+  --color-grey: #6e6a66;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply overflow-x-hidden bg-paper font-body font-light text-ink antialiased;
+  }
+}

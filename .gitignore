@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env*
+*.py
+dist/
+build/
+vite.config.js.timestamp-1781163486425-dde65fdd635e8.mjs

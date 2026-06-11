@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://holaprospect.com.au/sitemap.xml

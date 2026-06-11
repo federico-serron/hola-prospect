@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://holaprospect.com.au/</loc>
+    <lastmod>2026-06-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://holaprospect.com.au/images/hero-latte.webp</image:loc>
+      <image:title>Specialty coffee at Hola Prospect, Adelaide</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://holaprospect.com.au/images/beans-el-mestizo.webp</image:loc>
+      <image:title>El Mestizo house blend coffee beans</image:title>
+    </image:image>
+  </url>
+</urlset>
